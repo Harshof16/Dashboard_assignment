@@ -1,0 +1,52 @@
+.dashboard-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background: #f3f4f9;
+}
+
+.dashboard-content {
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex: 1;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+}
+
+.row-top {
+  align-items: stretch;
+}
+
+.row-top > :first-child {
+  flex: 2.2;
+  min-width: 0;
+}
+
+.row-top > :last-child {
+  flex: 1.5;
+  min-width: 0;
+}
+
+.row-middle {
+  align-items: stretch;
+}
+
+.row-middle > * {
+  flex: 1;
+  min-width: 0;
+}
+
+.row-bottom {
+  align-items: stretch;
+}
+
+.row-bottom > * {
+  flex: 1;
+  min-width: 0;
+}

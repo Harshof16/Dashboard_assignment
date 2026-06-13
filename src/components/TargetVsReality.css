@@ -1,0 +1,34 @@
+.tvr-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.tvr-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tvr-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.tvr-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.tvr-value {
+  font-size: 13px;
+  font-weight: 700;
+  margin-left: auto;
+}

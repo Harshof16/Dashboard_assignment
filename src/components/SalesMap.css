@@ -1,0 +1,36 @@
+.sales-map-card {
+  flex: 1;
+}
+
+.world-map-container {
+  position: relative;
+}
+
+.world-map-svg {
+  width: 100%;
+  height: 200px;
+  border-radius: 8px;
+  background: #f9fafb;
+}
+
+.map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: #6b7280;
+}
+
+.legend-item span {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  display: inline-block;
+}

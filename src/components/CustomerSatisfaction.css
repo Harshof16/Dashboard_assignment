@@ -1,0 +1,26 @@
+.satisfaction-footer {
+  display: flex;
+  gap: 24px;
+  margin-top: 14px;
+}
+
+.sat-stat {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.sat-stat strong {
+  color: #1a1a2e;
+  font-size: 13px;
+  margin-left: 4px;
+}
+
+.sat-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
